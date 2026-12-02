@@ -1,3 +1,3 @@
 # Doorsturen
 
-woordjes-op-niveau.nl stuurt bezoekers door naar https://woordjesopniveau.nl (GitHub Pages).
+woordjes-op-niveau.nl stuurt bezoekers door naar https://op-niveau.nl (GitHub Pages).
